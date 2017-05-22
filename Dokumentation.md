@@ -13,3 +13,11 @@ Idag har jag bytt ut feature bilderna till divs med ikoner i istället. Jag har 
 Stötte inte på några problem.
 
 Nästa gång ska jag göra klart animationer för features!
+
+22 - 05 - 17
+
+Idag har jag kommit rätt så långt på sidan "webbern", har gjort bl.a "Våra medarbetare".
+
+Ett problem som jag stötte på var att hitta bra bilder.
+
+Nästa gång ska jag göra klart sidan "webbern" och sidan "kontakt"
