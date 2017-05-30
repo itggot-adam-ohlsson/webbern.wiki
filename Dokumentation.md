@@ -21,3 +21,9 @@ Idag har jag kommit rätt så långt på sidan "webbern", har gjort bl.a "Våra 
 Ett problem som jag stötte på var att hitta bra bilder.
 
 Nästa gång ska jag göra klart sidan "webbern" och sidan "kontakt"
+
+29 - 05 - 17
+
+Idag har jag gjort "projects" och lagt till några sektioner på start-sidan!
+
+Nästa gång ska jag börja på sidan "Beställ"
