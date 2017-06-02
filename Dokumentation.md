@@ -35,3 +35,9 @@ Idag har jag gjort grundlayouten för sidan "Packages".
 Har ett problem med att hitta bra bilder.
 
 Det sista jag ska göra nu är att göra klart sidan "Packages" och sedan börja på mobil versionen.
+
+## PROJEKTET KLART 02 - 06 - 2017
+
+Sidan är klar och anpassad för mobil, desktop och surfplatta!
+
+
