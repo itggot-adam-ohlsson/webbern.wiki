@@ -27,3 +27,11 @@ Nästa gång ska jag göra klart sidan "webbern" och sidan "kontakt"
 Idag har jag gjort "projects" och lagt till några sektioner på start-sidan!
 
 Nästa gång ska jag börja på sidan "Beställ"
+
+02 - 06 - 2017
+
+Idag har jag gjort grundlayouten för sidan "Packages".
+
+Har ett problem med att hitta bra bilder.
+
+Det sista jag ska göra nu är att göra klart sidan "Packages" och sedan börja på mobil versionen.
