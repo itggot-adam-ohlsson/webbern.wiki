@@ -1,5 +1,5 @@
 ## Idé
-En sida som handlar om Adam Olsson och där man kan beställa webbsidor till sitt företag. 
+En där man kan beställa webbsidor till sitt företag. 
 
 ## Persona
 
